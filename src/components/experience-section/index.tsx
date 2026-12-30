@@ -23,7 +23,7 @@ const ExperienceSection = () => {
       <div className="page-shell grid gap-12 lg:grid-cols-[1fr_1.7fr]">
         <Reveal>
           <div>
-            <p className="eyebrow mb-4">02 / {t('experiences.label')}</p>
+            <p className="eyebrow mb-4">{t('experiences.label')}</p>
             <h2 className="section-title">{t('experiences.title')}</h2>
             <p className="mt-6 max-w-sm text-base text-muted">
               {t('experiences.description')}

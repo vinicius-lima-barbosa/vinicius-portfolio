@@ -9,7 +9,7 @@ const AboutSection = () => {
       <div className="page-shell grid gap-12 lg:grid-cols-[1fr_1.7fr]">
         <Reveal>
           <div>
-            <p className="eyebrow mb-4">03 / {t('about.label')}</p>
+            <p className="eyebrow mb-4">{t('about.label')}</p>
             <h2 className="section-title">{t('about.title')}</h2>
           </div>
         </Reveal>

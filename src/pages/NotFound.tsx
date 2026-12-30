@@ -6,7 +6,7 @@ const NotFound = () => {
 
   return (
     <main className="page-shell flex min-h-screen flex-col items-start justify-center py-24">
-      <p className="eyebrow mb-6">404 / {t('notFound.label')}</p>
+      <p className="eyebrow mb-6">{t('notFound.label')}</p>
       <h1 className="hero-title max-w-2xl text-4xl font-semibold md:text-6xl">
         {t('notFound.title')}
       </h1>

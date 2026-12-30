@@ -47,7 +47,7 @@ const ProjectsSection = () => {
         <Reveal>
           <div className="mb-12 grid gap-6 md:grid-cols-2 md:items-end">
             <div>
-              <p className="eyebrow mb-4">01 / {t('projects.label')}</p>
+              <p className="eyebrow mb-4">{t('projects.label')}</p>
               <h2 className="section-title">{t('projects.title')}</h2>
             </div>
             <p className="max-w-lg text-base text-muted">

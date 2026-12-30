@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import LanguageSelector from './LanguageSelector';
 
-const NAV_ITEMS = ['home', 'projects', 'experiences', 'about', 'contact'];
+const NAV_ITEMS = ['home', 'experiences', 'projects', 'about', 'contact'];
 
 const Navigation = () => {
   const [activeSection, setActiveSection] = useState('home');

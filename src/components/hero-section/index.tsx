@@ -21,33 +21,44 @@ const HeroSection = () => {
             className="hero-enter hero-title max-w-[680px] text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl"
             style={{ '--enter-delay': '80ms' } as CSSProperties}
           >
-            {t('hero.line1')}
-            <br />
-            {t('hero.line2')}
+            {t('hero.name')}
           </h1>
           <p
-            className="hero-enter mt-8 max-w-[680px] text-lg text-muted"
+            className="hero-enter mt-6 max-w-[680px] text-lg text-muted"
             style={{ '--enter-delay': '160ms' } as CSSProperties}
           >
-            {t('hero.description')}
+            {t('hero.summary')}
           </p>
-          <a
-            className="hero-enter button-primary group mt-8"
-            href="#projects"
+          <div
+            className="hero-enter mt-8 flex flex-wrap items-center gap-x-8 gap-y-4"
             style={{ '--enter-delay': '240ms' } as CSSProperties}
           >
-            {t('hero.button')}{' '}
-            <span aria-hidden="true" className="arrow-slide">
-              ↗
-            </span>
-          </a>
-          <div
-            className="hero-enter mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-muted"
+            <a className="button-primary group" href="#projects">
+              {t('hero.button')}{' '}
+              <span aria-hidden="true" className="arrow-slide">
+                ↗
+              </span>
+            </a>
+            <a className="text-link group" href="#contact">
+              {t('hero.contactButton')}{' '}
+              <span aria-hidden="true" className="arrow-slide">
+                ↗
+              </span>
+            </a>
+          </div>
+          <dl
+            className="hero-enter mt-12 grid max-w-[680px] gap-4 text-sm sm:grid-cols-2"
             style={{ '--enter-delay': '320ms' } as CSSProperties}
           >
-            <span>{t('hero.production')}</span>
-            <span>{t('hero.remote')}</span>
-          </div>
+            <div>
+              <dt className="text-xs text-muted">{t('hero.availability')}</dt>
+              <dd className="mt-1 font-medium">{t('hero.production')}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-muted">{t('hero.workModel')}</dt>
+              <dd className="mt-1 font-medium">{t('hero.remote')}</dd>
+            </div>
+          </dl>
         </div>
 
         <div className="relative mx-auto w-full max-w-sm">
@@ -56,16 +67,13 @@ const HeroSection = () => {
             style={{ '--enter-delay': '200ms' } as CSSProperties}
           >
             <div className="mb-8 flex items-center justify-between">
-              <span className="eyebrow">{t('hero.profile')}</span>
-              <span className="text-xs text-muted" aria-hidden="true">
-                Vinícius Barbosa
-              </span>
+              <span className="eyebrow">{t('hero.cardLabel')}</span>
             </div>
             <div className="relative mx-auto aspect-square w-full max-w-64">
               <div className="portrait-orbit" aria-hidden="true" />
               <FadeImage
                 src={ProfileImage}
-                alt="Vinícius Barbosa"
+                alt={t('hero.name')}
                 width={256}
                 height={256}
                 fetchPriority="high"
@@ -74,17 +82,9 @@ const HeroSection = () => {
             </div>
             <div className="mt-8 text-center">
               <p className="text-2xl font-semibold tracking-tight">
-                Vinícius Barbosa<span className="text-sith-red">.</span>
+                {t('hero.name')}
               </p>
-              <p className="mt-2 text-sm text-muted">
-                React · Node.js · TypeScript
-              </p>
-            </div>
-            <div className="mt-8 flex items-center justify-between gap-4 border-t border-line pt-4 text-xs text-muted">
-              <span>{t('hero.signature')}</span>
-              <span className="text-sith-red" aria-hidden="true">
-                ✳
-              </span>
+              <p className="mt-2 text-sm text-muted">{t('hero.role')}</p>
             </div>
           </div>
         </div>

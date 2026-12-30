@@ -4,7 +4,7 @@
     "home": "Home",
     "projects": "Projects",
     "experiences": "Experience",
-    "about": "About",
+    "about": "Education",
     "contact": "Contact",
     "open": "Open menu",
     "close": "Close menu",
@@ -13,19 +13,20 @@
   },
   "hero": {
     "role": "Full stack developer",
-    "line1": "Code with purpose.",
-    "line2": "Solutions for the real world.",
-    "description": "I'm Vinícius Barbosa. I build interfaces, web applications and automations, connecting technology to the needs of the people who use it.",
-    "button": "Explore projects",
-    "production": "Building for production since 2025",
-    "remote": "Experience in remote teams",
-    "profile": "Behind the code",
-    "signature": "A little dark side. A lot of code."
+    "name": "Vinícius Lima Barbosa",
+    "summary": "Full stack developer at Nordsol, shipping production applications since 2025. Studying Computer Science at UEPB, expected to graduate in December 2026. I work with React, Next.js, Node.js and NestJS.",
+    "button": "View projects",
+    "contactButton": "Get in touch",
+    "production": "Production applications since 2025",
+    "remote": "Remote work",
+    "availability": "Experience",
+    "workModel": "Setup",
+    "cardLabel": "Profile"
   },
   "projects": {
-    "label": "Personal projects",
-    "title": "Ideas that became products.",
-    "description": "Products I designed, built and shipped, from problem to delivery.",
+    "label": "Projects",
+    "title": "Personal projects",
+    "description": "Two self-built projects in production, with live sites.",
     "stack": "Technologies used",
     "contribution": "My contribution",
     "result": "Delivery and impact",
@@ -33,57 +34,52 @@
     "reclamaPatos": {
       "type": "Local platform",
       "title": "Reclama Patos",
-      "context": "A Patos-PB platform in the style of Reclame Aqui, where people post anonymous complaints and reviews about local companies and job openings, with moderation before publishing and a right of reply.",
-      "contribution": "I designed the product and built the application end to end: UI/UX, frontend and backend, the moderation panel and the legal pages. I implemented the abuse protections — Cloudflare Turnstile, honeypot, per-IP limits and an encrypted access log — and covered the critical flows with automated tests.",
-      "result": "A published platform with the full flow working: search, anonymous report, moderation and publishing, with the company reply shown alongside each complaint."
+      "context": "A platform for anonymous complaints and reviews of companies and job openings in Patos-PB, with moderation before publishing and a right of reply.",
+      "contribution": "I designed and built the product end to end: frontend, backend, moderation panel, legal pages, and unit and end-to-end tests with Playwright. I implemented the abuse protections: Turnstile, honeypot, per-IP limits and an encrypted access log.",
+      "result": "Live at reclama-patos.vercel.app, with the full flow in operation: search, anonymous report, moderation and publishing."
     },
     "sertaoAtende": {
       "type": "Public ombudsman",
       "title": "Sertão Atende",
-      "context": "An ombudsman platform for public agencies that centralizes requests, complaints, reports, compliments and freedom-of-information requests, with routing by department, deadlines and reports.",
-      "contribution": "I designed the multi-tenant architecture and built the backend with NestJS and PostgreSQL, plus the web panel in Next.js. I integrated WhatsApp support with n8n and Evolution API automations, real-time notifications, CSV reports and media storage.",
-      "result": "A published platform with WhatsApp support and a management panel, ready for each agency to run its own teams, departments and channels."
+      "context": "A multi-tenant ombudsman platform for public agencies, with case intake, routing by department, deadlines and reports.",
+      "contribution": "I designed the multi-tenant architecture and built the backend in NestJS and PostgreSQL and the web panel in Next.js. I integrated WhatsApp support with n8n and Evolution API, real-time notifications, CSV reports and media storage.",
+      "result": "WhatsApp support and a management panel in production, with data separated per agency."
     }
   },
   "experiences": {
-    "label": "Career",
-    "title": "Experience built through real work.",
-    "description": "Working on real products, from building new applications to evolving existing systems.",
+    "label": "Experience",
+    "title": "Professional experience",
+    "description": "Working on web products since 2025.",
     "remote": "Remote",
     "current": "Present",
     "nordsol": {
       "role": "Full stack developer",
       "start": "May 2025",
-      "description": "Development of referral and customer support systems. Work across architecture, frontend, backend, testing, automation and containerization."
+      "description": "Lead referral and customer support systems. Architecture, frontend with Next.js and React, backend with NestJS, testing, n8n automations and Docker containerization."
     },
     "sun4": {
       "role": "Frontend developer",
       "start": "Jul 2025",
       "end": "Apr 2026",
-      "description": "Refactoring a legal management platform, managing application state, standardizing components and automating delivery with CI/CD."
+      "description": "Refactoring a legal management platform: React, Next.js, Zustand, TypeScript standardization, code review and CI/CD pipelines."
     }
   },
-  "tagline": {
-    "label": "How I approach development",
-    "line1": "Understand the problem.",
-    "line2": "Build with purpose."
-  },
   "about": {
-    "label": "About me",
-    "title": "Curious to learn. Thoughtful about building.",
-    "description": "I'm a full stack developer and a Computer Science student at UEPB. I have professional experience with production applications and enjoy contributing to decisions that connect code, products and real needs.",
-    "approach": "I focus on maintainability, testing and collaboration. I also use LLMs in my daily development work, taking responsibility for reviewing the output and making technical decisions.",
+    "label": "Education and languages",
+    "title": "Computer Science, UEPB",
+    "description": "Bachelor's degree in Computer Science at the State University of Paraíba, from 2022 to 2026.",
+    "approach": "I focus on maintainability, testing and code review. I use LLMs to support development, with review and technical decisions remaining my responsibility.",
     "educationLabel": "Education",
     "degree": "Bachelor's degree in Computer Science",
     "university": "State University of Paraíba",
-    "educationDate": "2022 to 2026 · In progress, expected completion in December",
+    "educationDate": "2022 to 2026 · expected graduation in December 2026",
     "languageLabel": "Languages",
     "english": "English B2",
-    "englishDescription": "Good reading, writing and verbal communication skills, with experience interviewing in English."
+    "englishDescription": "Reading, writing and speaking; interviews in English."
   },
   "skills": {
-    "title": "Technologies in practice",
-    "description": "Tools used in the work presented here.",
+    "title": "Technologies",
+    "description": "Stack used in the projects and current work.",
     "categories": {
       "frontend": "Interfaces",
       "backend": "Backend and databases",
@@ -91,9 +87,9 @@
     }
   },
   "contact": {
-    "label": "Let's talk",
-    "title": "Your next project can start with a conversation.",
-    "description": "To discuss a professional opportunity, a project or exchange ideas, choose a channel below or send a message.",
+    "label": "Contact",
+    "title": "Get in touch",
+    "description": "Available for full stack opportunities. Email is usually the fastest way to reach me.",
     "channels": {
       "email": "Email",
       "linkedin": "LinkedIn",
@@ -101,13 +97,13 @@
       "whatsapp": "WhatsApp"
     },
     "form": {
-      "title": "Tell me what you have in mind",
+      "title": "Message",
       "name": "Name",
-      "namePlaceholder": "What should I call you?",
+      "namePlaceholder": "Your name",
       "email": "Email",
       "emailPlaceholder": "you@example.com",
       "message": "Message",
-      "messagePlaceholder": "Tell me about the opportunity or project...",
+      "messagePlaceholder": "Your message",
       "button": "Send message",
       "sending": "Sending message..."
     },
@@ -117,7 +113,6 @@
     "fallback": "contact me by email."
   },
   "footer": {
-    "signature": "May the Force be with your projects.",
     "top": "Back to top"
   },
   "language": {
@@ -126,9 +121,9 @@
     "english": "English"
   },
   "notFound": {
-    "label": "Out of orbit",
-    "title": "This page is in another galaxy.",
-    "description": "This address doesn't exist. Return to the portfolio to explore my work.",
+    "label": "Error 404",
+    "title": "Page not found",
+    "description": "The address you accessed does not exist on this site.",
     "button": "Back to portfolio"
   }
 }

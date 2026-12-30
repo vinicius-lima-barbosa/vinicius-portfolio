@@ -62,7 +62,7 @@ const ContactSection = () => {
       <div className="page-shell grid gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <div>
-            <p className="eyebrow mb-4">04 / {t('contact.label')}</p>
+            <p className="eyebrow mb-4">{t('contact.label')}</p>
             <h2 className="section-title">{t('contact.title')}</h2>
             <p className="mt-6 max-w-lg text-base text-muted">
               {t('contact.description')}

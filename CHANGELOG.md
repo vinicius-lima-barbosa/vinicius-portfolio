@@ -7,6 +7,18 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-30
+
+### Alterado
+
+- O conteúdo passa a ter tom de currículo: títulos de seção factuais, hero com
+  nome, cargo e resumo de trajetória, descrições de experiência e projetos com
+  stack e escopo reais. Foram removidas as frases de efeito, a numeração
+  decorativa das seções e a assinatura do rodapé.
+- Ordem das seções mudou para Experiência → Projetos → Formação → Tecnologias →
+  Contato, com a navegação acompanhando.
+- Metadados de `index.html` (título, descrição e Open Graph) atualizados.
+
 ## [2.3.0] - 2026-12-30
 
 ### Adicionado
@@ -144,7 +156,8 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - ESLint, Prettier e EditorConfig.
 - Página `NotFound` e roteamento básico.
 
-[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.3.0...HEAD
+[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.4.0...HEAD
+[2.4.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.0.1...v2.1.0

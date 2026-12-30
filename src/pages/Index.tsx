@@ -22,8 +22,8 @@ const Index = () => {
       <Navigation />
       <main id="main" tabIndex={-1}>
         <HeroSection />
-        <ProjectsSection />
         <ExperienceSection />
+        <ProjectsSection />
         <AboutSection />
         <SkillsSection />
         <ContactSection />

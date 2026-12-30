@@ -7,10 +7,9 @@ const Footer = () => {
     <footer className="border-t border-line py-8">
       <div className="page-shell flex flex-col gap-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
         <p>
-          © {new Date().getFullYear()} Vinícius Barbosa
+          © {new Date().getFullYear()} Vinícius Lima Barbosa
           <span className="text-sith-red">.</span>
         </p>
-        <p>{t('footer.signature')}</p>
         <a href="#home" className="text-link">
           {t('footer.top')}{' '}
           <span aria-hidden="true" className="arrow-slide">
