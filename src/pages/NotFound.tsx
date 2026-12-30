@@ -14,7 +14,10 @@ const NotFound = () => {
         {t('notFound.description')}
       </p>
       <Link to="/" className="button-primary mt-8">
-        {t('notFound.button')} <span aria-hidden="true">↗</span>
+        {t('notFound.button')}{' '}
+        <span aria-hidden="true" className="arrow-slide">
+          ↗
+        </span>
       </Link>
     </main>
   );

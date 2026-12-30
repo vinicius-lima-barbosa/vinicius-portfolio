@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next';
+import type { CSSProperties } from 'react';
 import ProfileImage from '../../assets/my-image.jpeg';
+import FadeImage from '../fade-image';
 
 const HeroSection = () => {
   const { t } = useTranslation();
@@ -8,29 +10,51 @@ const HeroSection = () => {
     <section id="home" className="page-shell pb-16 pt-24 md:pb-24">
       <div className="grid items-center gap-16 lg:grid-cols-[1.5fr_1fr]">
         <div>
-          <p className="eyebrow mb-6 flex items-center gap-3">
+          <p
+            className="hero-enter eyebrow mb-6 flex items-center gap-3"
+            style={{ '--enter-delay': '0ms' } as CSSProperties}
+          >
             <span className="h-2 w-2 rounded-full bg-sith-red" />
             {t('hero.role')}
           </p>
-          <h1 className="hero-title max-w-[680px] text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
+          <h1
+            className="hero-enter hero-title max-w-[680px] text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl"
+            style={{ '--enter-delay': '80ms' } as CSSProperties}
+          >
             {t('hero.line1')}
             <br />
             {t('hero.line2')}
           </h1>
-          <p className="mt-8 max-w-[680px] text-lg text-muted">
+          <p
+            className="hero-enter mt-8 max-w-[680px] text-lg text-muted"
+            style={{ '--enter-delay': '160ms' } as CSSProperties}
+          >
             {t('hero.description')}
           </p>
-          <a className="button-primary mt-8" href="#projects">
-            {t('hero.button')} <span aria-hidden="true">↗</span>
+          <a
+            className="hero-enter button-primary group mt-8"
+            href="#projects"
+            style={{ '--enter-delay': '240ms' } as CSSProperties}
+          >
+            {t('hero.button')}{' '}
+            <span aria-hidden="true" className="arrow-slide">
+              ↗
+            </span>
           </a>
-          <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-muted">
+          <div
+            className="hero-enter mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-muted"
+            style={{ '--enter-delay': '320ms' } as CSSProperties}
+          >
             <span>{t('hero.production')}</span>
             <span>{t('hero.remote')}</span>
           </div>
         </div>
 
         <div className="relative mx-auto w-full max-w-sm">
-          <div className="panel relative overflow-hidden p-6 md:p-8">
+          <div
+            className="hero-enter panel relative overflow-hidden p-6 md:p-8"
+            style={{ '--enter-delay': '200ms' } as CSSProperties}
+          >
             <div className="mb-8 flex items-center justify-between">
               <span className="eyebrow">{t('hero.profile')}</span>
               <span className="text-xs text-muted" aria-hidden="true">
@@ -39,7 +63,7 @@ const HeroSection = () => {
             </div>
             <div className="relative mx-auto aspect-square w-full max-w-64">
               <div className="portrait-orbit" aria-hidden="true" />
-              <img
+              <FadeImage
                 src={ProfileImage}
                 alt="Vinícius Barbosa"
                 width={256}

@@ -7,6 +7,26 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-30
+
+### Adicionado
+
+- Movimentos sutis em CSS puro: entrada em cascata no hero, reveal por bloco
+  com atraso escalonado nas seções, blur-up nas imagens (`FadeImage`) e
+  microinterações de hover em cards, tags e setas.
+- A navegação ganha fundo e sombra ao rolar e um indicador deslizante da seção
+  ativa.
+
+### Alterado
+
+- O `Reveal` passa a animar 16px (antes 32px) em 700ms, com `rootMargin` para
+  disparar um pouco antes e comportamento inalterado com
+  `prefers-reduced-motion`.
+
+### Removido
+
+- Seção de tagline (`TaglineSection`).
+
 ## [2.2.0] - 2026-12-30
 
 ### Alterado
@@ -124,7 +144,8 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - ESLint, Prettier e EditorConfig.
 - Página `NotFound` e roteamento básico.
 
-[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.2.0...HEAD
+[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.3.0...HEAD
+[2.3.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.0.0...v2.0.1

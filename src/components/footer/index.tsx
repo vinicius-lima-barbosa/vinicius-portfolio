@@ -12,7 +12,10 @@ const Footer = () => {
         </p>
         <p>{t('footer.signature')}</p>
         <a href="#home" className="text-link">
-          {t('footer.top')} <span aria-hidden="true">↑</span>
+          {t('footer.top')}{' '}
+          <span aria-hidden="true" className="arrow-slide">
+            ↑
+          </span>
         </a>
       </div>
     </footer>
