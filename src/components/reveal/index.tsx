@@ -1,7 +1,12 @@
 import { useEffect, useRef } from 'react';
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 
-const Reveal = ({ children }: { children: ReactNode }) => {
+type RevealProps = {
+  children: ReactNode;
+  delay?: number;
+};
+
+const Reveal = ({ children, delay = 0 }: RevealProps) => {
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -21,14 +26,18 @@ const Reveal = ({ children }: { children: ReactNode }) => {
           observer.disconnect();
         }
       },
-      { threshold: 0.05 }
+      { threshold: 0.05, rootMargin: '0px 0px -8% 0px' }
     );
     observer.observe(element);
     return () => observer.disconnect();
   }, []);
 
   return (
-    <div ref={ref} className="reveal">
+    <div
+      ref={ref}
+      className="reveal reveal-delay"
+      style={{ '--reveal-delay': `${delay}ms` } as CSSProperties}
+    >
       {children}
     </div>
   );

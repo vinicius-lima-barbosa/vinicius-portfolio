@@ -4,7 +4,7 @@
     "home": "Início",
     "projects": "Projetos",
     "experiences": "Experiência",
-    "about": "Sobre",
+    "about": "Formação",
     "contact": "Contato",
     "open": "Abrir menu",
     "close": "Fechar menu",
@@ -13,83 +13,73 @@
   },
   "hero": {
     "role": "Desenvolvedor full stack",
-    "line1": "Código com propósito.",
-    "line2": "Soluções para o mundo real.",
-    "description": "Sou Vinícius Barbosa. Desenvolvo interfaces, sistemas web e automações, conectando tecnologia às necessidades de quem usa.",
-    "button": "Explorar projetos",
-    "production": "Em produção desde 2025",
-    "remote": "Experiência em equipes remotas",
-    "profile": "Por trás do código",
-    "signature": "Um pouco do lado negro. Muito código."
+    "name": "Vinícius Lima Barbosa",
+    "summary": "Desenvolvedor full stack na Nordsol, com aplicações em produção desde 2025. Cursando Ciência da Computação na UEPB, com conclusão prevista para dezembro de 2026. Trabalho com React, Next.js, Node.js e NestJS.",
+    "button": "Ver projetos",
+    "contactButton": "Entrar em contato",
+    "production": "Aplicações em produção desde 2025",
+    "remote": "Trabalho remoto",
+    "availability": "Experiência",
+    "workModel": "Formato",
+    "cardLabel": "Perfil"
   },
   "projects": {
-    "label": "Trabalhos selecionados",
-    "title": "Da necessidade à entrega.",
-    "description": "Projetos profissionais em que contribuí com desenvolvimento, decisões técnicas e evolução do produto.",
+    "label": "Projetos",
+    "title": "Projetos pessoais",
+    "description": "Dois projetos próprios publicados, com site no ar.",
     "stack": "Tecnologias utilizadas",
     "contribution": "Minha contribuição",
     "result": "Entrega e impacto",
-    "support": {
-      "type": "Atendimento",
-      "title": "Atendimento conectado ao WhatsApp",
-      "context": "Uma plataforma própria de atendimento ao cliente, com automações para apoiar o fluxo de comunicação da Nordsol.",
-      "contribution": "Desenvolvi a aplicação com Next.js e Nest.js, integrei automações via n8n e conteinerizei a aplicação com Docker. Trabalhei em conjunto com UI/UX na experiência dos clientes e da equipe interna.",
-      "result": "A plataforma permitiu eliminar os gastos com softwares de terceiros utilizados no atendimento."
+    "visitSite": "Visitar site",
+    "reclamaPatos": {
+      "type": "Plataforma local",
+      "title": "Reclama Patos",
+      "context": "Plataforma de reclamações e avaliações anônimas de empresas e vagas de Patos-PB, com moderação antes da publicação e direito de resposta.",
+      "contribution": "Concebi e desenvolvi o produto de ponta a ponta: frontend, backend, painel de moderação, páginas legais e testes unitários e E2E com Playwright. Implementei as proteções contra abuso: Turnstile, honeypot, limite por IP e log de acesso criptografado.",
+      "result": "Publicado em reclama-patos.vercel.app, com o fluxo completo em operação: busca, relato anônimo, moderação e publicação."
     },
-    "referrals": {
-      "type": "Sistema web",
-      "title": "Indicações que viram oportunidades",
-      "context": "Um sistema de indicação de leads para apoiar a captação de clientes da Nordsol.",
-      "contribution": "Liderei o desenvolvimento com React, Node.js e PostgreSQL. Desenhei a arquitetura para acomodar novas regras de negócio e escrevi testes a cada nova funcionalidade.",
-      "result": "Entrega de um sistema próprio de indicações, com testes para apoiar a estabilidade e uma estrutura preparada para evolução."
-    },
-    "legal": {
-      "type": "Modernização",
-      "title": "Evolução de uma plataforma jurídica",
-      "context": "Uma plataforma de gestão jurídica da Sun4, com componentes legados e necessidade de evolução contínua.",
-      "contribution": "Atuei na refatoração com React e Next.js, implementei gerenciamento de estado com Zustand e contribuí com a padronização em TypeScript e code reviews.",
-      "result": "Também estruturei pipelines de CI/CD integrados ao GitHub, automatizando testes e deploys para reduzir o caminho entre desenvolvimento e produção."
+    "sertaoAtende": {
+      "type": "Ouvidoria pública",
+      "title": "Sertão Atende",
+      "context": "Plataforma de ouvidoria multi-tenant para órgãos públicos, com registros de manifestações, encaminhamento por secretaria, prazos e relatórios.",
+      "contribution": "Desenhei a arquitetura multi-tenant e desenvolvi o backend em NestJS e PostgreSQL e o painel web em Next.js. Integrei o atendimento por WhatsApp com n8n e Evolution API, notificações em tempo real, relatórios em CSV e armazenamento de mídia.",
+      "result": "Atendimento por WhatsApp e painel de gestão publicados, com dados separados por órgão."
     }
   },
   "experiences": {
-    "label": "Trajetória",
-    "title": "Experiência que se constrói fazendo.",
-    "description": "Atuação em produtos reais, da construção de novas aplicações à evolução de sistemas existentes.",
+    "label": "Experiência",
+    "title": "Experiência profissional",
+    "description": "Atuação em produtos web desde 2025.",
     "remote": "Remoto",
     "current": "Atual",
     "nordsol": {
       "role": "Desenvolvedor full stack",
       "start": "Mai 2025",
-      "description": "Desenvolvimento de sistemas de indicação e atendimento ao cliente. Atuação em arquitetura, frontend, backend, testes, automações e conteinerização."
+      "description": "Sistemas de indicação de leads e de atendimento ao cliente. Arquitetura, frontend com Next.js e React, backend com NestJS, testes, automações com n8n e conteinerização com Docker."
     },
     "sun4": {
       "role": "Desenvolvedor frontend",
       "start": "Jul 2025",
       "end": "Abr 2026",
-      "description": "Refatoração de uma plataforma de gestão jurídica, gerenciamento de estado, padronização de componentes e automação de entregas com CI/CD."
+      "description": "Refatoração de plataforma de gestão jurídica: React, Next.js, Zustand, padronização em TypeScript, code review e pipelines de CI/CD."
     }
   },
-  "tagline": {
-    "label": "Como penso o desenvolvimento",
-    "line1": "Entender o problema.",
-    "line2": "Construir com propósito."
-  },
   "about": {
-    "label": "Sobre mim",
-    "title": "Curiosidade para aprender. Cuidado para construir.",
-    "description": "Sou desenvolvedor full stack e estudante de Ciência da Computação na UEPB. Tenho experiência profissional com aplicações em produção e gosto de participar das decisões que conectam código, produto e necessidades reais.",
-    "approach": "Trabalho com foco em manutenção, testes e colaboração. Também utilizo LLMs no dia a dia para apoiar o desenvolvimento, mantendo a revisão e as decisões técnicas sob minha responsabilidade.",
+    "label": "Formação e idiomas",
+    "title": "Ciência da Computação, UEPB",
+    "description": "Bacharelado em Ciência da Computação na Universidade Estadual da Paraíba, de 2022 a 2026.",
+    "approach": "Trabalho com foco em manutenção, testes e revisão de código. Uso LLMs como apoio ao desenvolvimento, com a revisão e as decisões técnicas sob minha responsabilidade.",
     "educationLabel": "Formação",
     "degree": "Bacharelado em Ciência da Computação",
     "university": "Universidade Estadual da Paraíba",
-    "educationDate": "2022 a 2026 · Em andamento, conclusão prevista em dezembro",
+    "educationDate": "2022 a 2026 · conclusão prevista em dezembro de 2026",
     "languageLabel": "Idiomas",
     "english": "Inglês B2",
-    "englishDescription": "Boa leitura, escrita e comunicação verbal, com experiência em entrevistas em inglês."
+    "englishDescription": "Leitura, escrita e conversação; entrevistas em inglês."
   },
   "skills": {
-    "title": "Tecnologias na prática",
-    "description": "Ferramentas utilizadas nos trabalhos apresentados.",
+    "title": "Tecnologias",
+    "description": "Stack usada nos projetos e no trabalho atual.",
     "categories": {
       "frontend": "Interfaces",
       "backend": "Backend e banco de dados",
@@ -97,9 +87,9 @@
     }
   },
   "contact": {
-    "label": "Vamos conversar",
-    "title": "Seu próximo projeto pode começar com uma conversa.",
-    "description": "Para conversar sobre uma oportunidade profissional, um projeto ou trocar experiências, escolha um dos canais abaixo ou envie uma mensagem.",
+    "label": "Contato",
+    "title": "Fale comigo",
+    "description": "Disponível para oportunidades full stack. Responder por e-mail costuma ser mais rápido.",
     "channels": {
       "email": "Email",
       "linkedin": "LinkedIn",
@@ -107,23 +97,22 @@
       "whatsapp": "WhatsApp"
     },
     "form": {
-      "title": "Conte o que você tem em mente",
+      "title": "Mensagem",
       "name": "Nome",
-      "namePlaceholder": "Como posso te chamar?",
+      "namePlaceholder": "Seu nome",
       "email": "Email",
       "emailPlaceholder": "voce@exemplo.com",
       "message": "Mensagem",
-      "messagePlaceholder": "Conte sobre a oportunidade ou o projeto...",
+      "messagePlaceholder": "Sua mensagem",
       "button": "Enviar mensagem",
       "sending": "Enviando mensagem..."
     },
     "sending": "Sua mensagem está sendo enviada.",
     "success": "Mensagem enviada. Obrigado pelo contato.",
     "error": "Não foi possível enviar a mensagem. Tente novamente ou",
-    "fallback": "entre em contato por email."
+    "fallback": "entre em contato por e-mail."
   },
   "footer": {
-    "signature": "Que a força esteja com seus projetos.",
     "top": "Voltar ao início"
   },
   "language": {
@@ -132,9 +121,9 @@
     "english": "English"
   },
   "notFound": {
-    "label": "Fora da órbita",
-    "title": "Esta página ficou em outra galáxia.",
-    "description": "O endereço que você acessou não existe. Volte ao portfólio para conhecer meu trabalho.",
+    "label": "Erro 404",
+    "title": "Página não encontrada",
+    "description": "O endereço acessado não existe neste site.",
     "button": "Voltar ao portfólio"
   }
 }

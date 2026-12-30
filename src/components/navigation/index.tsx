@@ -2,14 +2,18 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import LanguageSelector from './LanguageSelector';
 
-const NAV_ITEMS = ['home', 'projects', 'experiences', 'about', 'contact'];
+const NAV_ITEMS = ['home', 'experiences', 'projects', 'about', 'contact'];
 
 const Navigation = () => {
   const [activeSection, setActiveSection] = useState('home');
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  const { t } = useTranslation();
+  const linksRef = useRef<HTMLDivElement>(null);
+  const linkRefs = useRef<Record<string, HTMLAnchorElement | null>>({});
+  const [indicator, setIndicator] = useState({ left: 0, width: 0 });
+  const { t, i18n } = useTranslation();
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -25,6 +29,31 @@ const Navigation = () => {
     });
     return () => observer.disconnect();
   }, []);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    const container = linksRef.current;
+    if (!container) return;
+    const measure = () => {
+      const link = linkRefs.current[activeSection];
+      if (!link) return;
+      setIndicator({ left: link.offsetLeft, width: link.offsetWidth });
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(container);
+    window.addEventListener('resize', measure);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('resize', measure);
+    };
+  }, [activeSection, i18n.resolvedLanguage]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -73,7 +102,7 @@ const Navigation = () => {
       <header className="fixed inset-x-0 top-0 z-50 px-6 pt-6 md:px-8">
         <nav
           aria-label={t('navigation.label')}
-          className="mx-auto flex w-max max-w-full items-center gap-6 rounded-full border border-line bg-background/90 px-6 py-3 backdrop-blur-xl"
+          className={`mx-auto flex w-max max-w-full items-center gap-6 rounded-full border px-6 py-3 backdrop-blur-xl transition-[background-color,border-color,box-shadow] duration-700 ease-fluid ${scrolled ? 'border-white/10 bg-background/95 shadow-[0_12px_32px_-16px_rgba(0,0,0,0.8)]' : 'border-line bg-background/90'}`}
         >
           <a
             href="#home"
@@ -83,18 +112,30 @@ const Navigation = () => {
           >
             VB<span className="text-sith-red">.</span>
           </a>
-          <div className="hidden items-center gap-6 lg:flex">
+          <div
+            ref={linksRef}
+            className="relative hidden items-center gap-6 lg:flex"
+          >
+            <span
+              aria-hidden="true"
+              className="nav-indicator absolute -bottom-1.5 h-0.5 rounded-full bg-sith-red"
+              style={{
+                width: indicator.width,
+                transform: `translateX(${indicator.left}px)`,
+                opacity: indicator.width ? 1 : 0
+              }}
+            />
             {NAV_ITEMS.map((id) => (
               <a
                 key={id}
+                ref={(element) => {
+                  linkRefs.current[id] = element;
+                }}
                 href={`#${id}`}
                 aria-current={activeSection === id ? 'location' : undefined}
                 className={`text-sm font-medium transition-colors duration-700 ease-fluid hover:text-foreground ${activeSection === id ? 'text-foreground' : 'text-muted'}`}
               >
                 {t(`navigation.${id}`)}
-                {activeSection === id && (
-                  <span className="mx-auto mt-1 block h-0.5 w-3 rounded-full bg-sith-red" />
-                )}
               </a>
             ))}
           </div>
