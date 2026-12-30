@@ -7,6 +7,15 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-30
+
+### Alterado
+
+- A seção de projetos passa a apresentar os projetos pessoais **Reclama Patos**
+  e **Sertão Atende**, com as logos dos projetos, links para os sites publicados
+  e textos revisados em pt-BR e en-US. Os antigos cards de trabalhos
+  profissionais foram removidos.
+
 ## [2.1.0] - 2026-12-30
 
 ### Adicionado
@@ -115,7 +124,8 @@ e o projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - ESLint, Prettier e EditorConfig.
 - Página `NotFound` e roteamento básico.
 
-[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/vinicius-lima-barbosa/vinicius-portfolio/compare/v1.3.0...v2.0.0

@@ -23,32 +23,26 @@
     "signature": "A little dark side. A lot of code."
   },
   "projects": {
-    "label": "Selected work",
-    "title": "From a need to a working solution.",
-    "description": "Professional projects where I contributed to development, technical decisions and product evolution.",
+    "label": "Personal projects",
+    "title": "Ideas that became products.",
+    "description": "Products I designed, built and shipped, from problem to delivery.",
     "stack": "Technologies used",
     "contribution": "My contribution",
     "result": "Delivery and impact",
-    "support": {
-      "type": "Customer support",
-      "title": "Customer support connected to WhatsApp",
-      "context": "An internal customer support platform with automations to support Nordsol's communication workflows.",
-      "contribution": "I developed the application with Next.js and Nest.js, integrated n8n automations and containerized the application with Docker. I worked with UI/UX on the experience for customers and the internal team.",
-      "result": "The platform enabled the company to eliminate spending on third party software used for customer support."
+    "visitSite": "Visit site",
+    "reclamaPatos": {
+      "type": "Local platform",
+      "title": "Reclama Patos",
+      "context": "A Patos-PB platform in the style of Reclame Aqui, where people post anonymous complaints and reviews about local companies and job openings, with moderation before publishing and a right of reply.",
+      "contribution": "I designed the product and built the application end to end: UI/UX, frontend and backend, the moderation panel and the legal pages. I implemented the abuse protections — Cloudflare Turnstile, honeypot, per-IP limits and an encrypted access log — and covered the critical flows with automated tests.",
+      "result": "A published platform with the full flow working: search, anonymous report, moderation and publishing, with the company reply shown alongside each complaint."
     },
-    "referrals": {
-      "type": "Web application",
-      "title": "Referrals that create opportunities",
-      "context": "A lead referral system to support customer acquisition at Nordsol.",
-      "contribution": "I led development with React, Node.js and PostgreSQL. I designed the architecture to accommodate new business rules and wrote tests for each new feature.",
-      "result": "An internal referral system, with tests to support stability and a structure designed for further development."
-    },
-    "legal": {
-      "type": "Modernization",
-      "title": "Evolving a legal management platform",
-      "context": "A legal management platform at Sun4 with legacy components and a need for ongoing development.",
-      "contribution": "I worked on refactoring with React and Next.js, implemented state management with Zustand, and contributed to TypeScript standardization and code reviews.",
-      "result": "I also built CI/CD pipelines integrated with GitHub, automating tests and deployments to shorten the path from development to production."
+    "sertaoAtende": {
+      "type": "Public ombudsman",
+      "title": "Sertão Atende",
+      "context": "An ombudsman platform for public agencies that centralizes requests, complaints, reports, compliments and freedom-of-information requests, with routing by department, deadlines and reports.",
+      "contribution": "I designed the multi-tenant architecture and built the backend with NestJS and PostgreSQL, plus the web panel in Next.js. I integrated WhatsApp support with n8n and Evolution API automations, real-time notifications, CSV reports and media storage.",
+      "result": "A published platform with WhatsApp support and a management panel, ready for each agency to run its own teams, departments and channels."
     }
   },
   "experiences": {

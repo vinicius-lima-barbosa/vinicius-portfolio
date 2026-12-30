@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import NordsolLogo from '../../assets/NordsolLogo.png';
-import Sun4Logo from '../../assets/Sun4Logo.png';
+import NordsolLogo from '../../assets/experiencias/nordsol.png';
+import Sun4Logo from '../../assets/experiencias/sun4.png';
 
 const EXPERIENCES = [
   {

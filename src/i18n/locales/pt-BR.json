@@ -23,32 +23,26 @@
     "signature": "Um pouco do lado negro. Muito código."
   },
   "projects": {
-    "label": "Trabalhos selecionados",
-    "title": "Da necessidade à entrega.",
-    "description": "Projetos profissionais em que contribuí com desenvolvimento, decisões técnicas e evolução do produto.",
+    "label": "Projetos pessoais",
+    "title": "Ideias que viraram produto.",
+    "description": "Produtos que concebi, construí e coloquei no ar, do problema à entrega.",
     "stack": "Tecnologias utilizadas",
     "contribution": "Minha contribuição",
     "result": "Entrega e impacto",
-    "support": {
-      "type": "Atendimento",
-      "title": "Atendimento conectado ao WhatsApp",
-      "context": "Uma plataforma própria de atendimento ao cliente, com automações para apoiar o fluxo de comunicação da Nordsol.",
-      "contribution": "Desenvolvi a aplicação com Next.js e Nest.js, integrei automações via n8n e conteinerizei a aplicação com Docker. Trabalhei em conjunto com UI/UX na experiência dos clientes e da equipe interna.",
-      "result": "A plataforma permitiu eliminar os gastos com softwares de terceiros utilizados no atendimento."
+    "visitSite": "Visitar site",
+    "reclamaPatos": {
+      "type": "Plataforma local",
+      "title": "Reclama Patos",
+      "context": "Plataforma de Patos-PB no estilo Reclame Aqui, onde pessoas registram reclamações e avaliações anônimas sobre empresas e vagas de emprego, com moderação antes da publicação e direito de resposta.",
+      "contribution": "Concebi o produto e desenvolvi a aplicação de ponta a ponta: UI/UX, frontend e backend, painel de moderação e páginas legais. Implementei as proteções contra abuso — Cloudflare Turnstile, honeypot, limites por IP e registro de acesso criptografado — e cobri os fluxos críticos com testes automatizados.",
+      "result": "Plataforma publicada com o fluxo completo em funcionamento: busca, relato anônimo, moderação e publicação, com resposta da empresa junto a cada reclamação."
     },
-    "referrals": {
-      "type": "Sistema web",
-      "title": "Indicações que viram oportunidades",
-      "context": "Um sistema de indicação de leads para apoiar a captação de clientes da Nordsol.",
-      "contribution": "Liderei o desenvolvimento com React, Node.js e PostgreSQL. Desenhei a arquitetura para acomodar novas regras de negócio e escrevi testes a cada nova funcionalidade.",
-      "result": "Entrega de um sistema próprio de indicações, com testes para apoiar a estabilidade e uma estrutura preparada para evolução."
-    },
-    "legal": {
-      "type": "Modernização",
-      "title": "Evolução de uma plataforma jurídica",
-      "context": "Uma plataforma de gestão jurídica da Sun4, com componentes legados e necessidade de evolução contínua.",
-      "contribution": "Atuei na refatoração com React e Next.js, implementei gerenciamento de estado com Zustand e contribuí com a padronização em TypeScript e code reviews.",
-      "result": "Também estruturei pipelines de CI/CD integrados ao GitHub, automatizando testes e deploys para reduzir o caminho entre desenvolvimento e produção."
+    "sertaoAtende": {
+      "type": "Ouvidoria pública",
+      "title": "Sertão Atende",
+      "context": "Plataforma de ouvidoria para órgãos públicos, que centraliza manifestações como solicitações, reclamações, denúncias, elogios e pedidos de acesso à informação, com encaminhamento por secretaria, prazos e relatórios.",
+      "contribution": "Desenhei a arquitetura multi-tenant e desenvolvi o backend com NestJS e PostgreSQL, além do painel web em Next.js. Integrei o atendimento por WhatsApp com automações no n8n e na Evolution API, notificações em tempo real, relatórios em CSV e armazenamento de mídia.",
+      "result": "Plataforma com atendimento por WhatsApp e painel de gestão publicados, pronta para que cada órgão opere com suas próprias equipes, secretarias e canais."
     }
   },
   "experiences": {
